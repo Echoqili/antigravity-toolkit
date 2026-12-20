@@ -1,0 +1,15 @@
+{
+  "name": "antigravity-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unified toolkit monorepo for Google Antigravity plugins (agy-doctor + agent-guard)",
+  "license": "MIT",
+  "workspaces": [
+    "packages/agy-doctor",
+    "packages/agent-guard"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present"
+  },
+  "repository": "Echoqili/antigravity-toolkit"
+}
