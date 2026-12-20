@@ -1,0 +1,18 @@
+{
+  "name": "agy-doctor",
+  "displayName": "AGY Doctor",
+  "version": "0.1.1",
+  "description": "One-command cross-platform diagnostics for Google Antigravity: catches overwritten localization, git worktreeConfig crashes, proxy/network mismatches, shell profile noise, and broken plugin manifests.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Echoqili",
+    "url": "https://github.com/Echoqili"
+  },
+  "homepage": "https://github.com/Echoqili/agy-doctor",
+  "repository": "https://github.com/Echoqili/agy-doctor",
+  "suggestedPrompts": [
+    "Run a health check on Antigravity",
+    "Agent keeps failing with terminated due to error, diagnose it",
+    "git clone keeps failing, check my network and proxy"
+  ]
+}
