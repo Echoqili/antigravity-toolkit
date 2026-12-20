@@ -1,0 +1,18 @@
+{
+  "name": "agent-guard",
+  "displayName": "Agent Guard",
+  "version": "0.1.1",
+  "description": "Zero-dependency safety net for Google Antigravity: blocks catastrophic shell commands, gates destructive git/SQL/publish ops, snapshots every turn to git refs, and rolls back cleanly.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Echoqili",
+    "url": "https://github.com/Echoqili"
+  },
+  "homepage": "https://github.com/Echoqili/agent-guard",
+  "repository": "https://github.com/Echoqili/agent-guard",
+  "suggestedPrompts": [
+    "What files did you change in this turn?",
+    "Roll back all edits from the last turn",
+    "List all agent-guard checkpoints"
+  ]
+}
