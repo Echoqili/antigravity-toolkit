@@ -1,0 +1,45 @@
+{
+  "name": "agy-agent-guard",
+  "version": "0.1.1",
+  "description": "Zero-dependency safety net & automatic per-turn git checkpoints plugin for Google Antigravity",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Echoqili",
+    "url": "https://github.com/Echoqili"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Echoqili/agent-guard.git"
+  },
+  "homepage": "https://github.com/Echoqili/agent-guard",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "agy-agent-guard": "./bin/cli.mjs"
+  },
+  "files": [
+    "plugin.json",
+    "hooks.json",
+    "assets/",
+    "bin/",
+    "scripts/",
+    "skills/",
+    "README.md",
+    "README.zh-CN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node scripts/guard.test.mjs"
+  },
+  "keywords": [
+    "antigravity",
+    "google-antigravity",
+    "antigravity-plugin",
+    "ai-agent",
+    "git-checkpoint",
+    "safety"
+  ]
+}
